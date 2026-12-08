@@ -3,7 +3,7 @@ proyecto de aula de estructuras de datos
 
 Juego que muestra el algoritmo **Shell Sort** ordenando por altura a los equipos de Haikyuu!!
 
-## Versión más reciente: `Shell Sort Haikyuu v11.html`
+## Versión más reciente: `Shell Sort Haikyuu v12.html`
 Se abre directamente en el navegador (todo va dentro del archivo).
 
 1. **Aprender**: intro hablada que explica Shell Sort.
@@ -21,5 +21,8 @@ Novedades de la v8:
 - Shiratorizawa con sus hojas de expresiones (Ushijima, Tendō, Ōhira, Semi, Yamagata, Shirabu, Kawanishi y Goshiki), con los nombres y alturas de la guía. Desde la v11, Soekawa también tiene su hoja.
 - Nueva intro: sin subtítulos ni la pantalla final, con una voz robótica que explica Shell Sort.
 - v9: voz de la intro corregida (se decía «Shell Sword»; ahora dice «ordenamiento Shell» y «ordenamiento por inserción», con un efecto robot más limpio).
+- v10: Goshiki y Shirabu con su hoja correcta.
+- v11: Soekawa con su hoja de expresiones: ya los 9 de Shiratorizawa usan su diseño.
+- v12: los dorsales de Shiratorizawa ya no salen al revés en el partido; celebraciones (¡Punto!, ¡Choca!, ¡En orden!, confeti) en naranja y negro; en el partido completo la red está más baja y los remates pasan por encima.
 
 Las alturas de Shiratorizawa salen de la guía de nombres y alturas; la de Soekawa es aproximada.
